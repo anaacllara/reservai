@@ -9,11 +9,11 @@ este arquivo organiza o tempo, a divisão entre os integrantes e a preparação 
 
 | Bloco | Slides | Conteúdo | Tempo | Quem fala |
 |-------|--------|----------|-------|-----------|
-| 1 | 1–3 | Abertura, problema, por que é difícil (o pico) | 1 min 30 s | [definir] |
-| 2 | 4–6 | Arquitetura, fluxo da reserva, CAP por operação | 2 min 20 s | [definir] |
-| 3 | 7–9 | Lock + LWT, MongoDB, Neo4j | 2 min 05 s | [definir] |
-| 4 | 10–12 | **Demo ao vivo**, resultado da disputa, teste de falha | 3 min 30 s | [definir] (quem opera a demo) |
-| 5 | 13–15 | Sharding e replicação, lições, perguntas | 1 min 30 s | [definir] |
+| 1 | 1–3 | Abertura, problema, por que é difícil (o pico) | 1 min 30 s | [Mariana](https://github.com/mariisena/) |
+| 2 | 4–6 | Arquitetura, fluxo da reserva, CAP por operação | 2 min 20 s | [Douglas](https://github.com/douglass-blip) |
+| 3 | 7–9 | Lock + LWT, MongoDB, Neo4j | 2 min 05 s | [Arthur](https://github.com/arthurgb2005) |
+| 4 | 10–12 | **Demo ao vivo**, resultado da disputa, teste de falha | 3 min 30 s | [Ana Clara](https://github.com/anaacllara/) |
+| 5 | 13–15 | Sharding e replicação, lições, perguntas | 1 min 30 s | [Ana Clara](https://github.com/anaacllara/) |
 | | | **Total** | **~11 min** | |
 
 A margem de 1 minuto até o limite de 12 cobre as trocas de quem fala e um imprevisto na demo.
