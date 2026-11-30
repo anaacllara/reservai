@@ -670,8 +670,6 @@ quando as escritas e leituras reais são executadas contra ela.
 
 ## 10. Uso de ferramentas de IA
 
-> **Rascunho para o grupo revisar e completar antes da entrega.**
-
 O grupo usou o Claude Code (assistente de programação da Anthropic) durante o desenvolvimento. O uso
 foi registrado em cada pull request do repositório, numa seção "Uso de IA" que descreve
 concretamente o que a ferramenta fez naquele PR. Entre os usos registrados:
